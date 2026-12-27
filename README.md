@@ -52,7 +52,6 @@
 ---
 
 ### 📫 Connect with Me
-*(Tambahkan link LinkedIn, Instagram, Email, atau Linktree kamu di sini)*
-- 🌐 Portfolio / Linktree: `https://linktr.ee/RidhoAqsha`
-- 💼 LinkedIn: `https://www.linkedin.com/in/muhammad-ridho-aqsha-92186a457?utm_source=share_via&utm_content=profile&utm_medium=member_android`
-- 📧 Email: `muhammadridhoaqsha@gmail.com`
+- 🌐 Portfolio / Linktree: [linktr.ee/RidhoAqsha](https://linktr.ee/RidhoAqsha)
+- 💼 LinkedIn: [Muhammad Ridho Aqsha](https://www.linkedin.com/in/muhammad-ridho-aqsha-92186a457)
+- 📧 Email: [muhammadridhoaqsha@gmail.com](mailto:muhammadridhoaqsha@gmail.com)
