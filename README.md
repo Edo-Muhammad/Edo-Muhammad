@@ -45,8 +45,7 @@
 
 ### 📊 GitHub Stats
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Edo-Muhammad&show_icons=true&theme=tokyonight&hide_border=true" height="150" alt="stats graph" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Edo-Muhammad&layout=compact&theme=tokyonight&hide_border=true" height="150" alt="languages graph" />
+  <img src="https://streak-stats.demolab.com?user=Edo-Muhammad&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </div>
 
 ---
