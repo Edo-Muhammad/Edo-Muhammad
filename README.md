@@ -43,10 +43,7 @@
 
 ---
 
-### 📊 GitHub Stats
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=Edo-Muhammad&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-</div>
+
 
 ---
 
